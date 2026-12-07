@@ -1,16 +1,16 @@
 class Solti < Formula
   desc "Solti Platform CLI — schedule and run asynchronous workloads without managing infrastructure"
   homepage "https://solti.run"
-  version "0.3.3"
+  version "0.4.0"
 
   on_arm do
-    url "https://github.com/trysolti/homebrew-tap/releases/download/v0.3.3/solti-0.3.3-darwin-arm64.tar.gz"
-    sha256 "d03a026a6f795532f5882d4e76e9fbdfe2e3e17808930e25d8bb18f6ac3719af"
+    url "https://github.com/trysolti/homebrew-tap/releases/download/v0.4.0/solti-0.4.0-darwin-arm64.tar.gz"
+    sha256 "23c1ca61b41735450dc441c17f45e689eb0f522a26e25c4bdb51cdb3a668e469"
   end
 
   on_intel do
-    url "https://github.com/trysolti/homebrew-tap/releases/download/v0.3.3/solti-0.3.3-darwin-x64.tar.gz"
-    sha256 "33318d467c81dbbdf9b5cb6a33e5061d8c277b681773f794c2039d6074aa8605"
+    url "https://github.com/trysolti/homebrew-tap/releases/download/v0.4.0/solti-0.4.0-darwin-x64.tar.gz"
+    sha256 "53a010f9fc02426c0fbf84ec079c80c6395656154804c21bd68ce29b16bba706"
   end
 
   def install
